@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.hotel.ui.RoomController"
+      spacing="20"
+      styleClass="main-content"
+      stylesheets="@/css/style.css">
+
+    <!-- TITLE -->
+    <Label text="Manage Rooms" styleClass="title"/>
+
+    <!-- FORM CARD -->
+    <VBox spacing="15" styleClass="card">
+
+        <!-- ROOM ID -->
+        <TextField fx:id="roomNumberField" promptText="Room ID"/>
+
+        <!-- 🔴 ROOM TYPE DROPDOWN -->
+        <ComboBox fx:id="typeDropdown" promptText="Select Room Type"/>
+
+        <!-- PRICE (AUTO FILLED) -->
+        <TextField fx:id="priceField"
+                   promptText="Price"
+                   editable="false"/>
+
+        <!-- BUTTONS -->
+        <HBox spacing="10">
+            <Button text="Add Room"
+                    onAction="#handleAddRoom"
+                    styleClass="primary-button"/>
+
+            <Button text="View Rooms"
+                    onAction="#handleViewRooms"/>
+
+            <Button text="Delete Room"
+                    onAction="#handleDeleteRoom"/>
+        </HBox>
+
+    </VBox>
+
+    <!-- OUTPUT -->
+    <VBox styleClass="card">
+        <TextArea fx:id="outputArea"
+                  prefHeight="300"
+                  wrapText="true"
+                  style="-fx-control-inner-background: #1f2937; -fx-text-fill: white;"/>
+    </VBox>
+
+</VBox>

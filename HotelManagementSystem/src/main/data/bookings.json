@@ -1,0 +1,35 @@
+[
+  {
+    "bookingId": 2,
+    "roomId": 201,
+    "customer": {
+      "customerId": 0,
+      "name": "kj",
+      "phone": "9873345211"
+    },
+    "checkIn": "2026-04-10",
+    "checkOut": "2026-04-12"
+  },
+  {
+    "bookingId": 4,
+    "roomId": 301,
+    "customer": {
+      "customerId": 0,
+      "name": "hamza",
+      "phone": "2475829132"
+    },
+    "checkIn": "2026-04-11",
+    "checkOut": "2026-04-13"
+  },
+  {
+    "bookingId": 5,
+    "roomId": 202,
+    "customer": {
+      "customerId": 0,
+      "name": "raj",
+      "phone": "9823456185"
+    },
+    "checkIn": "2026-04-11",
+    "checkOut": "2026-04-17"
+  }
+]

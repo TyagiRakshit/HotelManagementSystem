@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.hotel.ui.ViewBookingController"
+      spacing="20"
+      styleClass="main-content"
+      stylesheets="@/css/style.css">
+
+    <Label text="View Bookings" styleClass="title"/>
+
+    <VBox styleClass="card" VBox.vgrow="ALWAYS">
+        <TextArea fx:id="outputArea"
+                  prefHeight="400"
+                  VBox.vgrow="ALWAYS"
+                  wrapText="true"
+                  style="-fx-control-inner-background: #1f2937; -fx-text-fill: white;"/>
+    </VBox>
+
+    <HBox spacing="10">
+        <TextField fx:id="bookingIdField" promptText="Booking ID"/>
+        <Button text="Checkout"
+                onAction="#handleCheckout"
+                styleClass="primary-button"/>
+    </HBox>
+
+</VBox>

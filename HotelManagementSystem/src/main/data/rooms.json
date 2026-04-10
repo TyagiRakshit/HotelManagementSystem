@@ -1,0 +1,38 @@
+[
+  {
+    "roomId": 101,
+    "type": "STANDARD",
+    "price": 500.0,
+    "isAvailable": true
+  },
+  {
+    "roomId": 102,
+    "type": "STANDARD",
+    "price": 500.0,
+    "isAvailable": true
+  },
+  {
+    "roomId": 201,
+    "type": "DELUXE",
+    "price": 1000.0,
+    "isAvailable": false
+  },
+  {
+    "roomId": 202,
+    "type": "DELUXE",
+    "price": 1000.0,
+    "isAvailable": false
+  },
+  {
+    "roomId": 301,
+    "type": "SUITE",
+    "price": 1500.0,
+    "isAvailable": false
+  },
+  {
+    "roomId": 302,
+    "type": "SUITE",
+    "price": 1500.0,
+    "isAvailable": true
+  }
+]

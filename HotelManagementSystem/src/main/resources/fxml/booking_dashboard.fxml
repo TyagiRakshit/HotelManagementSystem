@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.hotel.ui.BookingDashboardController"
+            stylesheets="@style.css">
+
+    <!-- LEFT PANEL -->
+    <left>
+        <VBox spacing="15" styleClass="sidebar">
+
+            <Label text="Booking Panel" styleClass="logo"/>
+
+            <Button text="Create Booking"
+                    onAction="#handleCreateBooking"
+                    maxWidth="Infinity"/>
+
+            <Button text="Available Rooms"
+                    onAction="#handleAvailableRooms"
+                    maxWidth="Infinity"/>
+
+            <Button text="View Bookings"
+                    onAction="#handleViewBookings"
+                    maxWidth="Infinity"/>
+
+            <Button text="Checkout"
+                    onAction="#handleCheckout"
+                    maxWidth="Infinity"/>
+
+            <Button text="Back"
+                    onAction="#handleBack"
+                    maxWidth="Infinity"/>
+
+        </VBox>
+    </left>
+
+    <!-- RIGHT PANEL -->
+    <center>
+        <StackPane fx:id="contentArea" styleClass="main-content"/>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            stylesheets="@/css/style.css">
+
+    <center>
+        <!-- 🔴 FORCE FULL WIDTH -->
+        <TabPane tabClosingPolicy="UNAVAILABLE"
+                 maxWidth="Infinity"
+                 maxHeight="Infinity"
+                 prefWidth="Infinity"
+                 prefHeight="Infinity"
+                 BorderPane.alignment="CENTER">
+
+            <tabs>
+
+                <Tab text="Create Booking" closable="false">
+                    <content>
+                        <fx:include source="create_booking.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="View Booking" closable="false">
+                    <content>
+                        <fx:include source="view_bookings.fxml"/>
+                    </content>
+                </Tab>
+
+            </tabs>
+
+        </TabPane>
+    </center>
+
+</BorderPane>

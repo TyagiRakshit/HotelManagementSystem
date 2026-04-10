@@ -1,0 +1,152 @@
+.root {
+    -fx-background-color: #0d1117;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #161b22;
+    -fx-padding: 20;
+    -fx-pref-width: 200;
+}
+
+.logo {
+    -fx-text-fill: #bb86fc;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+.button:hover {
+    -fx-background-color: #bb86fc;
+    -fx-text-fill: black;
+}
+
+/* Main content */
+.main-content {
+    -fx-padding: 30;
+}
+
+/* Title */
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Card */
+.card {
+    -fx-background-color: #1f2937;
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+}
+
+/* INPUT FIELDS */
+.text-field {
+    -fx-background-color: #1f2937;
+    -fx-text-fill: white;
+    -fx-border-color: #bb86fc;
+    -fx-border-radius: 8;
+}
+
+/* 🔴 COMBOBOX FIX */
+.combo-box {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #bb86fc;
+    -fx-border-radius: 8;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: #1f2937;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #1f2937;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #bb86fc;
+    -fx-text-fill: black;
+}
+
+/* PRIMARY BUTTON */
+.primary-button {
+    -fx-background-color: #bb86fc;
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+}
+
+.primary-button:hover {
+    -fx-background-color: #9a67ea;
+}
+
+/* TEXT AREA */
+.text-area {
+    -fx-control-inner-background: #1f2937;
+    -fx-text-fill: white;
+}
+
+/* Stats */
+.stat-value {
+    -fx-text-fill: #bb86fc;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.card-title {
+    -fx-text-fill: #9ca3af;
+}
+/* Strong labels in booking */
+.label {
+    -fx-text-fill: white;
+}
+
+/* =========================
+   TAB FIX (SAFE)
+========================= */
+
+.tab-pane {
+    -fx-background-color: #0d1117;
+}
+
+.tab-pane .tab-header-area {
+    -fx-background-color: #161b22;
+}
+
+/* REMOVE fixed width completely */
+.tab-pane .tab {
+    -fx-background-color: #1f2937;
+    -fx-alignment: CENTER;
+}
+
+/* Tab text */
+.tab-pane .tab-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Selected tab */
+.tab-pane .tab:selected {
+    -fx-background-color: #bb86fc;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: black;
+}
+
+/* Clean header background */
+.tab-pane *.tab-header-background {
+    -fx-background-color: #161b22;
+}

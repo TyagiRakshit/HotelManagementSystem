@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.hotel.ui.DashboardController"
+            stylesheets="@/css/style.css">
+
+    <!-- SIDEBAR -->
+    <left>
+        <VBox styleClass="sidebar" spacing="20">
+            <Label text="Admin" styleClass="logo"/>
+
+            <!-- 🔴 NEW -->
+            <Button text="Dashboard" onAction="#handleDashboard" maxWidth="Infinity"/>
+
+            <Button text="Rooms" onAction="#handleRooms" maxWidth="Infinity"/>
+            <Button text="Bookings" onAction="#handleBookings" maxWidth="Infinity"/>
+            <Button text="Logout" onAction="#handleLogout" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+
+    <!-- RIGHT -->
+    <center>
+        <StackPane>
+
+            <!-- DASHBOARD CONTENT -->
+            <VBox fx:id="dashboardContent" spacing="20" styleClass="main-content">
+
+                <Label text="Dashboard" styleClass="title"/>
+
+                <HBox spacing="20">
+                    <VBox styleClass="card">
+                        <Label text="Total Rooms" styleClass="card-title"/>
+                        <Label fx:id="totalRoomsLabel" styleClass="stat-value"/>
+                    </VBox>
+
+                    <VBox styleClass="card">
+                        <Label text="Guests" styleClass="card-title"/>
+                        <Label fx:id="totalGuestsLabel" styleClass="stat-value"/>
+                    </VBox>
+
+                    <VBox styleClass="card">
+                        <Label text="Available Rooms" styleClass="card-title"/>
+                        <Label fx:id="availableRoomsLabel" styleClass="stat-value"/>
+                    </VBox>
+                </HBox>
+
+            </VBox>
+
+            <!-- 🔴 DYNAMIC CONTENT -->
+            <StackPane fx:id="contentArea"/>
+
+        </StackPane>
+    </center>
+
+</BorderPane>

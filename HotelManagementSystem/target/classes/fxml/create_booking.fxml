@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.hotel.ui.CreateBookingController"
+      spacing="20"
+      styleClass="main-content"
+      stylesheets="@/css/style.css">
+
+    <Label text="Create Booking" styleClass="title"/>
+
+    <VBox spacing="15" styleClass="card">
+
+        <ComboBox fx:id="roomCombo" promptText="Select Available Room"/>
+
+        <HBox spacing="10">
+            <Label text="Room Type:"/>
+            <Label fx:id="typeLabel" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+        </HBox>
+
+        <HBox spacing="10">
+            <Label text="Price / day:"/>
+            <Label fx:id="priceLabel" style="-fx-text-fill: white; -fx-font-weight: bold;"/>
+        </HBox>
+
+        <TextField fx:id="nameField" promptText="Customer Name"/>
+        <TextField fx:id="phoneField" promptText="Phone Number"/>
+
+        <!-- 🔴 FIXED DATE SECTION -->
+        <HBox spacing="20">
+
+            <VBox spacing="5">
+                <Label text="Check-in Date"/>
+                <DatePicker fx:id="checkInDate"/>
+            </VBox>
+
+            <VBox spacing="5">
+                <Label text="Check-out Date"/>
+                <DatePicker fx:id="checkOutDate"/>
+            </VBox>
+
+        </HBox>
+
+        <Button text="Create Booking"
+                onAction="#handleCreateBooking"
+                styleClass="primary-button"/>
+
+    </VBox>
+
+    <VBox styleClass="card">
+        <TextArea fx:id="outputArea"
+                  prefHeight="220"
+                  wrapText="true"
+                  style="-fx-control-inner-background: #1f2937; -fx-text-fill: white;"/>
+    </VBox>
+
+</VBox>
